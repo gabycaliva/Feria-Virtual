@@ -1,0 +1,189 @@
+/* ==========================================================================
+   HOJA DE ESTILOS BASE - FERIA VIRTUAL DE INFORMÁTICA
+   Estructura tomada de las especificaciones del archivo base
+   ========================================================================== */
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #e3f2fd;
+}
+
+/* Contenido principal */
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 25px auto;
+    flex: 1;
+}
+
+section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,.15);
+    text-align: center;
+}
+
+section h2 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+/* imagen de PORTADA */
+img {
+    display: block;
+    width: 80%;
+    max-width: 220px;
+    margin: 20px auto;
+    border-radius: 8px;
+    border: 3px solid #ddd;
+}
+
+.pantalla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.oculta {
+    display: none !important;
+}
+
+/* Botón de INICIO */
+.boton-accion {
+    display: inline-block;
+    background: #342296;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.boton-accion:hover {
+    background: #603f80;
+}
+
+/* Pantalla de juego */
+.barra-estado {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #8d08fa;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.rejilla-opciones {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.boton-opcion {
+    width: 100%;
+    padding: 14px;
+    background: #ffffff;
+    color: #333;
+    border: 2px solid #1565c0;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    text-align: left;
+}
+
+.boton-opcion:hover {
+    background: #603f80;
+    color: white;
+}
+
+/* resultados finales según puntaje */
+.contenido-final {
+    width: 100%;
+    padding: 35px 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.texto-resultado {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.estado-rojo {
+    background-color: #d32f2f;
+    color: #ffffff;
+    border: 3px solid #b71c1c;
+}
+
+.estado-amarillo {
+    background-color: #fbc02d;
+    color: #212121;
+    border: 3px solid #f57f17;
+}
+
+.estado-verde {
+    background-color: #388e3c;
+    color: #ffffff;
+    border: 3px solid #1b5e20;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}

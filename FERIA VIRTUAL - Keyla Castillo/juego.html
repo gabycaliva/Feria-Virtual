@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Web: IA Generativa y Asistentes Virtuales</title>
+    <link rel="stylesheet" href="jstyles.css">
+</head>
+<body>
+
+    <header>
+        <h1>IA Generativa y Asistentes Virtuales</h1>
+        <p>Desafío de Preguntas y Respuestas</p>
+    </header>
+
+    <!-- contenedor PRINCIPAL -->
+    <main id="contenedor-principal">
+
+        <!-- pantalla de inicio -->
+        <section id="pantalla-inicio" class="pantalla activa">
+            <h2>Bienvenido al Juego</h2>
+            <p>Demuestra tus conocimientos sobre Inteligencia Artificial respondiendo a las preguntas.</p>
+
+            <!-- Imagen de portada  -->
+            <img src="imagenes/imgJ.jpeg"  id="imagen-portada">
+
+            <!-- Botón de inicio -->
+            <button id="btn-inicio" class="boton-accion">JUGAR</button>
+        </section>
+
+
+        <!-- pantalla de JUEGO -->
+        <section id="pantalla-juego" class="pantalla oculta">
+            <!-- Marcador de puntaje inicializado en 10/10 -->
+            <div class="barra-estado">
+                <span>Puntaje: </span>
+                <span id="indicador-puntaje">10/10</span>
+            </div>
+
+            <h2 id="texto-pregunta">Cargando pregunta...</h2>
+            
+            <!-- Contenedor de opciones -->
+            <div id="contenedor-opciones" class="rejilla-opciones">
+                <!-- Se generan desde JavaScript -->
+            </div>
+        </section>
+
+
+        <!-- pantalla de RESULTADOS -->
+        <section id="pantalla-final" class="pantalla oculta">
+            <div id="caja-resultado" class="contenido-final">
+                <h1 id="mensaje-resultado" class="texto-resultado">Evaluando resultados...</h1>
+                <p>Puntaje obtenido: <span id="puntaje-final">0</span> / 10</p>
+                <button id="btn-reiniciar" class="boton-accion">Volver a Jugar</button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Castillo Keyla 4°D 26/08/26</p>
+    </footer>
+
+    <script src="jscript.js"></script>
+</body>
+</html>
