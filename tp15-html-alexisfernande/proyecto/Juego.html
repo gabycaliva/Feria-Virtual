@@ -1,0 +1,43 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Hardware Gamer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Quiz de Hardware Gamer</h1>
+
+        <p>Responde las preguntas y demuestra cuánto sabes sobre computadoras Gamer.</p>
+
+        <h3 id="contador">Pregunta 1 de 5</h3>
+
+        <h2 id="pregunta">Pregunta</h2>
+
+        <div id="opciones">
+            <button id="opcion0" onclick="responder(0)"></button>
+            <button id="opcion1" onclick="responder(1)"></button>
+            <button id="opcion2" onclick="responder(2)"></button>
+        </div>
+
+        <p id="resultado"></p>
+
+        <button id="volver" onclick="reiniciarJuego()" style="display:none;">
+            Volver a jugar
+        </button>
+
+        <a href="index.html">Volver a la Feria Virtual</a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
